@@ -6245,10 +6245,7 @@
                            "store":  "Grace\u0027s Graceful Clothing",
                            "cost":  {
                                         "mark_of_grace":  40
-                                    },
-                           "buyBack":  {
-                                           "mark_of_grace":  32
-                                       }
+                                    }
                        }
                    ],
         "consumes":  [
@@ -6280,10 +6277,7 @@
                            "store":  "Grace\u0027s Graceful Clothing",
                            "cost":  {
                                         "mark_of_grace":  35
-                                    },
-                           "buyBack":  {
-                                           "mark_of_grace":  28
-                                       }
+                                    }
                        }
                    ],
         "consumes":  [
@@ -6315,10 +6309,7 @@
                            "store":  "Grace\u0027s Graceful Clothing",
                            "cost":  {
                                         "mark_of_grace":  60
-                                    },
-                           "buyBack":  {
-                                           "mark_of_grace":  48
-                                       }
+                                    }
                        }
                    ],
         "consumes":  [
@@ -6350,10 +6341,7 @@
                            "store":  "Grace\u0027s Graceful Clothing",
                            "cost":  {
                                         "mark_of_grace":  30
-                                    },
-                           "buyBack":  {
-                                           "mark_of_grace":  24
-                                       }
+                                    }
                        }
                    ],
         "consumes":  [
@@ -6385,10 +6373,7 @@
                            "store":  "Grace\u0027s Graceful Clothing",
                            "cost":  {
                                         "mark_of_grace":  55
-                                    },
-                           "buyBack":  {
-                                           "mark_of_grace":  44
-                                       }
+                                    }
                        }
                    ],
         "consumes":  [
@@ -6420,10 +6405,7 @@
                            "store":  "Grace\u0027s Graceful Clothing",
                            "cost":  {
                                         "mark_of_grace":  40
-                                    },
-                           "buyBack":  {
-                                           "mark_of_grace":  32
-                                       }
+                                    }
                        }
                    ],
         "consumes":  [
